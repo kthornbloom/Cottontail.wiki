@@ -16,3 +16,12 @@ As of this writing, the Gruntfile is set up with the following tasks;
 * Cssmin - Minify CSS files to reduce filesize
 * Watch - Watch for changed files, and run the above tasks when it finds one
 * BrowserSync - This creates a local server to test your project on. You can access this page on any device connected to your network. (watch terminal for the address) This means that you can pull up the same local website in several browsers and devices at once. Browsersync also inserts CSS without refreshing the whole page, and syncronizes things like scrolling, etc for all devices connected to the server.
+
+##Updating Packages
+Shouldn't need to do this too often, but here is the code to update to the latest version of node packages.
+
+```
+$ sudo npm install -g npm-check-updates
+$ npm-check-updates -u
+$ npm install
+```
